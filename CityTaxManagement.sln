@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CityTaxManagement", "CityTaxManagement\CityTaxManagement.csproj", "{8D750421-CE88-4F0B-8392-70F34EB31074}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CityTaxManagement.Tests", "CityTaxManagement.Tests\CityTaxManagement.Tests.csproj", "{2B98D591-7EA0-47A6-92BD-FB521951844C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8D750421-CE88-4F0B-8392-70F34EB31074}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D750421-CE88-4F0B-8392-70F34EB31074}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D750421-CE88-4F0B-8392-70F34EB31074}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D750421-CE88-4F0B-8392-70F34EB31074}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B98D591-7EA0-47A6-92BD-FB521951844C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B98D591-7EA0-47A6-92BD-FB521951844C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B98D591-7EA0-47A6-92BD-FB521951844C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B98D591-7EA0-47A6-92BD-FB521951844C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7310F2FA-CF2B-47D7-B153-F6534E89E67F}
+	EndGlobalSection
+EndGlobal
